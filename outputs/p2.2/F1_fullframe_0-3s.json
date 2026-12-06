@@ -1,0 +1,45 @@
+{
+ "style": "t1",
+ "times": [
+  0.0,
+  0.3,
+  0.6,
+  0.9,
+  1.2,
+  1.5,
+  1.8,
+  2.1,
+  2.4,
+  2.7
+ ],
+ "frame_ids": [
+  0,
+  3,
+  6,
+  9,
+  12,
+  15,
+  18,
+  21,
+  24,
+  27
+ ],
+ "images": [
+  "runs/p2.2/F_t1/00_f000_t1.png",
+  "runs/p2.2/F_t1/01_f003_t1.png",
+  "runs/p2.2/F_t1/02_f006_t1.png",
+  "runs/p2.2/F_t1/03_f009_t1.png",
+  "runs/p2.2/F_t1/04_f012_t1.png",
+  "runs/p2.2/F_t1/05_f015_t1.png",
+  "runs/p2.2/F_t1/06_f018_t1.png",
+  "runs/p2.2/F_t1/07_f021_t1.png",
+  "runs/p2.2/F_t1/08_f024_t1.png",
+  "runs/p2.2/F_t1/09_f027_t1.png"
+ ],
+ "prompt_tokens": 4867,
+ "generation_tokens": 686,
+ "latency_s": 19.6,
+ "status": "failed",
+ "raw_text": "```json\n{\n  \"per_frame\": [\n    {\n      \"frame\": 0,\n      \"t\": 0.0,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 1,\n      \"t\": 0.3,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 2,\n      \"t\": 0.6,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 3,\n      \"t\": 0.9,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 4,\n      \"t\": 1.2,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 5,\n      \"t\": 1.5,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 6,\n      \"t\": 1.8,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 7,\n      \"t\": 2.1,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 8,\n      \"t\": 2.4,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    },\n    {\n      \"frame\": 9,\n      \"t\": 2.7,\n      \"ball_visible\": true,\n      \"position\": \"at_feet\",\n      \"distance_change\": \"same\",\n      \"note\": \"球在球员脚下，位置清晰\"\n    }\n  ],\n  \"relation_changes\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 2.7,\n      \"from\": \"at_feet\",\n      \"to\": \"at_feet\",\n      \"evidence_frames\": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],\n      \"uncertainty\": \"无变化，球始终在球员脚下\"\n    }\n  ]\n}\n```",
+ "parsed": []
+}

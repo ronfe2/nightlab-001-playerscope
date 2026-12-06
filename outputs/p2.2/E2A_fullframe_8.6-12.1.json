@@ -1,0 +1,115 @@
+{
+ "window": [
+  8.6,
+  12.1
+ ],
+ "step": 0.4,
+ "style": "t1",
+ "times": [
+  8.6,
+  9.0,
+  9.4,
+  9.8,
+  10.2,
+  10.6,
+  11.0,
+  11.4,
+  11.8,
+  12.1
+ ],
+ "frame_ids": [
+  86,
+  90,
+  94,
+  98,
+  102,
+  106,
+  110,
+  114,
+  118,
+  121
+ ],
+ "images": [
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>",
+  "<local-path-removed>"
+ ],
+ "vlm": {
+  "text": "```json\n[\n    {\n        \"start_s\": 8.6,\n        \"end_s\": 12.1,\n        \"observed_action\": \"足球在画面中可见，位于目标球员的左侧，且在多帧中保持相对位置，未见明确触球或传球动作。\",\n        \"evidence_frames\": [8.6, 9.0, 9.4, 9.8, 10.2, 10.6, 11.0, 11.4, 11.8, 12.1],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"left_target\",\n        \"claims\": {\n            \"ball_visible\": true,\n            \"approach\": \"no\",\n            \"touch\": \"no\",\n            \"pass\": \"no\",\n            \"separation\": \"no\"\n        },\n        \"interpretation\": \"\",\n        \"uncertainty\": \"\"\n    }\n]\n```",
+  "latency_s": 12.2,
+  "prompt_tokens": 5029,
+  "generation_tokens": 204,
+  "status": "complete"
+ },
+ "status": "complete",
+ "status_note": "完整解析 1 条事件",
+ "events": [
+  {
+   "start_s": 8.6,
+   "end_s": 12.1,
+   "observed_action": "足球在画面中可见，位于目标球员的左侧，且在多帧中保持相对位置，未见明确触球或传球动作。",
+   "evidence_frames": [
+    8.6,
+    9.0,
+    9.4,
+    9.8,
+    10.2,
+    10.6,
+    11.0,
+    11.4,
+    11.8,
+    12.1
+   ],
+   "target_visibility": "clear",
+   "ball_state": "left_target",
+   "claims": {
+    "ball_visible": true,
+    "approach": "no",
+    "touch": "no",
+    "pass": "no",
+    "separation": "no"
+   },
+   "interpretation": "",
+   "uncertainty": "",
+   "evidence_frame_ids": [
+    118,
+    121,
+    121,
+    121
+   ],
+   "evidence_times": [
+    11.8,
+    12.1,
+    12.1,
+    12.1
+   ],
+   "direct_evidence_times": [
+    11.8,
+    12.1,
+    12.1,
+    12.1
+   ],
+   "context_evidence_times": [],
+   "guard_flags": [
+    "evidence_frame_out_of_range",
+    "possession_claim_without_ball_state"
+   ],
+   "guard_verdict": "uncertain",
+   "guard_note": "动作描述含控球类断言，但 ball_state 不支持"
+  }
+ ],
+ "guard": {
+  "events": 1,
+  "ok": 0,
+  "uncertain": 1,
+  "reject": 0
+ },
+ "raw_text": "```json\n[\n    {\n        \"start_s\": 8.6,\n        \"end_s\": 12.1,\n        \"observed_action\": \"足球在画面中可见，位于目标球员的左侧，且在多帧中保持相对位置，未见明确触球或传球动作。\",\n        \"evidence_frames\": [8.6, 9.0, 9.4, 9.8, 10.2, 10.6, 11.0, 11.4, 11.8, 12.1],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"left_target\",\n        \"claims\": {\n            \"ball_visible\": true,\n            \"approach\": \"no\",\n            \"touch\": \"no\",\n            \"pass\": \"no\",\n            \"separation\": \"no\"\n        },\n        \"interpretation\": \"\",\n        \"uncertainty\": \"\"\n    }\n]\n```"
+}

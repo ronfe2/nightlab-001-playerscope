@@ -1,0 +1,2401 @@
+{
+ "meta": {
+  "video": "<local-path-removed>",
+  "prompt": {
+   "type": "box",
+   "coords": [
+    430.0,
+    55.0,
+    520.0,
+    230.0
+   ]
+  },
+  "frames_total": 62,
+  "fps": 10.0,
+  "sam": {
+   "checkpoint": "<local-path-removed>",
+   "model": "appautomaton/sam3.1-multiplex-bf16-mlx",
+   "propagate_s": 84.5,
+   "fps_effective": 0.733
+  },
+  "guard_summary": {
+   "frames": 62,
+   "valid": 57,
+   "suspect": 5,
+   "lost": 0,
+   "raw_median_width": 158.5,
+   "clean_median_width": 125.5,
+   "raw_min_fill": 0.058,
+   "clean_min_fill": 0.296
+  },
+  "preview": {
+   "bbox": [
+    435,
+    60,
+    522,
+    234
+   ],
+   "area": 10067,
+   "fill": 0.654,
+   "score": 1.0,
+   "warnings": []
+  },
+  "vlm": {
+   "model": "<local-path-removed>",
+   "n_images": 8,
+   "input_style": "t1",
+   "sample_frames": [
+    0,
+    9,
+    17,
+    26,
+    35,
+    44,
+    52,
+    61
+   ],
+   "sample_times": [
+    0.0,
+    0.9,
+    1.7,
+    2.6,
+    3.5,
+    4.4,
+    5.2,
+    6.1
+   ],
+   "prompt_tokens": 2840,
+   "generation_tokens": 571,
+   "latency_s": 14.5,
+   "peak_memory_gb": 20.1,
+   "raw_text": "[\n    {\n        \"start_s\": 0.0,\n        \"end_s\": 0.9,\n        \"observed_action\": \"球员右脚在球后方，身体前倾，准备触球。\",\n        \"evidence_frames\": [0],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 0.9,\n        \"end_s\": 1.7,\n        \"observed_action\": \"球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。\",\n        \"evidence_frames\": [1, 2],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 1.7,\n        \"end_s\": 2.6,\n        \"observed_action\": \"球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。\",\n        \"evidence_frames\": [3],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 2.6,\n        \"end_s\": 3.5,\n        \"observed_action\": \"球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。\",\n        \"evidence_frames\": [4, 5],\n        \"target_visibility\": \"partial\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 3.5,\n        \"end_s\": 4.4,\n        \"observed_action\": \"球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。\",\n        \"evidence_frames\": [6],\n        \"target_visibility\": \"partial\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 4.4,\n        \"end_s\": 5.2,\n        \"observed_action\": \"球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。\",\n        \"evidence_frames\": [7],\n        \"target_visibility\": \"partial\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    }\n]",
+   "parse_error": null
+  },
+  "evidence_guard": {
+   "events": 6,
+   "ok": 6,
+   "uncertain": 0,
+   "reject": 0
+  },
+  "tracking": [
+   {
+    "frame": 0,
+    "score": 1.0,
+    "raw": {
+     "bbox": [
+      435,
+      60,
+      522,
+      234
+     ],
+     "area": 10067,
+     "score": 1.0,
+     "fill": 0.654,
+     "w": 88,
+     "h": 175
+    },
+    "clean": {
+     "bbox": [
+      435,
+      60,
+      522,
+      234
+     ],
+     "area": 10067,
+     "fill": 0.654,
+     "w": 88,
+     "h": 175,
+     "centroid": [
+      477.6,
+      135.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 1,
+    "score": 0.999731719493866,
+    "raw": {
+     "bbox": [
+      434,
+      60,
+      519,
+      234
+     ],
+     "area": 10019,
+     "score": 1.0,
+     "fill": 0.666,
+     "w": 86,
+     "h": 175
+    },
+    "clean": {
+     "bbox": [
+      434,
+      60,
+      519,
+      234
+     ],
+     "area": 10019,
+     "fill": 0.666,
+     "w": 86,
+     "h": 175,
+     "centroid": [
+      476.1,
+      135.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 2,
+    "score": 0.9992836117744446,
+    "raw": {
+     "bbox": [
+      433,
+      60,
+      517,
+      234
+     ],
+     "area": 9943,
+     "score": 0.999,
+     "fill": 0.668,
+     "w": 85,
+     "h": 175
+    },
+    "clean": {
+     "bbox": [
+      433,
+      60,
+      517,
+      234
+     ],
+     "area": 9943,
+     "fill": 0.668,
+     "w": 85,
+     "h": 175,
+     "centroid": [
+      474.6,
+      135.7
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 3,
+    "score": 0.9989705085754395,
+    "raw": {
+     "bbox": [
+      430,
+      60,
+      513,
+      234
+     ],
+     "area": 9639,
+     "score": 0.999,
+     "fill": 0.656,
+     "w": 84,
+     "h": 175
+    },
+    "clean": {
+     "bbox": [
+      430,
+      60,
+      513,
+      234
+     ],
+     "area": 9639,
+     "fill": 0.656,
+     "w": 84,
+     "h": 175,
+     "centroid": [
+      471.6,
+      136.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 4,
+    "score": 0.9975903034210205,
+    "raw": {
+     "bbox": [
+      424,
+      60,
+      505,
+      244
+     ],
+     "area": 9014,
+     "score": 0.998,
+     "fill": 0.594,
+     "w": 82,
+     "h": 185
+    },
+    "clean": {
+     "bbox": [
+      424,
+      60,
+      505,
+      244
+     ],
+     "area": 9014,
+     "fill": 0.594,
+     "w": 82,
+     "h": 185,
+     "centroid": [
+      464.5,
+      134.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 5,
+    "score": 0.9972105622291565,
+    "raw": {
+     "bbox": [
+      419,
+      60,
+      499,
+      252
+     ],
+     "area": 9342,
+     "score": 0.997,
+     "fill": 0.598,
+     "w": 81,
+     "h": 193
+    },
+    "clean": {
+     "bbox": [
+      419,
+      60,
+      499,
+      252
+     ],
+     "area": 9342,
+     "fill": 0.598,
+     "w": 81,
+     "h": 193,
+     "centroid": [
+      457.1,
+      135.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 6,
+    "score": 0.9970932006835938,
+    "raw": {
+     "bbox": [
+      415,
+      60,
+      496,
+      254
+     ],
+     "area": 9897,
+     "score": 0.997,
+     "fill": 0.619,
+     "w": 82,
+     "h": 195
+    },
+    "clean": {
+     "bbox": [
+      415,
+      60,
+      496,
+      254
+     ],
+     "area": 9897,
+     "fill": 0.619,
+     "w": 82,
+     "h": 195,
+     "centroid": [
+      452.3,
+      137.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 7,
+    "score": 0.9939730763435364,
+    "raw": {
+     "bbox": [
+      407,
+      60,
+      493,
+      254
+     ],
+     "area": 11202,
+     "score": 0.994,
+     "fill": 0.66,
+     "w": 87,
+     "h": 195
+    },
+    "clean": {
+     "bbox": [
+      407,
+      60,
+      493,
+      254
+     ],
+     "area": 11202,
+     "fill": 0.66,
+     "w": 87,
+     "h": 195,
+     "centroid": [
+      445.3,
+      141.9
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 8,
+    "score": 0.9930714964866638,
+    "raw": {
+     "bbox": [
+      384,
+      60,
+      495,
+      253
+     ],
+     "area": 13206,
+     "score": 0.993,
+     "fill": 0.608,
+     "w": 112,
+     "h": 194
+    },
+    "clean": {
+     "bbox": [
+      384,
+      60,
+      495,
+      253
+     ],
+     "area": 13206,
+     "fill": 0.608,
+     "w": 112,
+     "h": 194,
+     "centroid": [
+      436.9,
+      139.5
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 9,
+    "score": 0.9927523136138916,
+    "raw": {
+     "bbox": [
+      384,
+      60,
+      487,
+      254
+     ],
+     "area": 13254,
+     "score": 0.993,
+     "fill": 0.654,
+     "w": 104,
+     "h": 195
+    },
+    "clean": {
+     "bbox": [
+      384,
+      60,
+      487,
+      254
+     ],
+     "area": 13253,
+     "fill": 0.654,
+     "w": 104,
+     "h": 195,
+     "centroid": [
+      433.2,
+      143.1
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 10,
+    "score": 0.9930956959724426,
+    "raw": {
+     "bbox": [
+      379,
+      60,
+      485,
+      252
+     ],
+     "area": 12881,
+     "score": 0.993,
+     "fill": 0.624,
+     "w": 107,
+     "h": 193
+    },
+    "clean": {
+     "bbox": [
+      379,
+      60,
+      485,
+      252
+     ],
+     "area": 12881,
+     "fill": 0.624,
+     "w": 107,
+     "h": 193,
+     "centroid": [
+      431.3,
+      145.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 11,
+    "score": 0.9937310814857483,
+    "raw": {
+     "bbox": [
+      376,
+      60,
+      491,
+      252
+     ],
+     "area": 12896,
+     "score": 0.994,
+     "fill": 0.576,
+     "w": 116,
+     "h": 193
+    },
+    "clean": {
+     "bbox": [
+      376,
+      60,
+      491,
+      252
+     ],
+     "area": 12896,
+     "fill": 0.576,
+     "w": 116,
+     "h": 193,
+     "centroid": [
+      430.1,
+      147.9
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 12,
+    "score": 0.9943234920501709,
+    "raw": {
+     "bbox": [
+      363,
+      60,
+      497,
+      274
+     ],
+     "area": 13212,
+     "score": 0.994,
+     "fill": 0.455,
+     "w": 135,
+     "h": 215
+    },
+    "clean": {
+     "bbox": [
+      379,
+      60,
+      497,
+      262
+     ],
+     "area": 13120,
+     "fill": 0.543,
+     "w": 119,
+     "h": 203,
+     "centroid": [
+      430.0,
+      149.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 13,
+    "score": 0.9950097799301147,
+    "raw": {
+     "bbox": [
+      384,
+      60,
+      499,
+      264
+     ],
+     "area": 13126,
+     "score": 0.995,
+     "fill": 0.552,
+     "w": 116,
+     "h": 205
+    },
+    "clean": {
+     "bbox": [
+      384,
+      60,
+      499,
+      264
+     ],
+     "area": 13126,
+     "fill": 0.552,
+     "w": 116,
+     "h": 205,
+     "centroid": [
+      430.3,
+      149.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 14,
+    "score": 0.9948230981826782,
+    "raw": {
+     "bbox": [
+      356,
+      60,
+      498,
+      274
+     ],
+     "area": 13734,
+     "score": 0.995,
+     "fill": 0.447,
+     "w": 143,
+     "h": 215
+    },
+    "clean": {
+     "bbox": [
+      380,
+      60,
+      498,
+      264
+     ],
+     "area": 13663,
+     "fill": 0.56,
+     "w": 119,
+     "h": 205,
+     "centroid": [
+      432.6,
+      148.5
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 15,
+    "score": 0.9950463771820068,
+    "raw": {
+     "bbox": [
+      370,
+      60,
+      488,
+      261
+     ],
+     "area": 13772,
+     "score": 0.995,
+     "fill": 0.573,
+     "w": 119,
+     "h": 202
+    },
+    "clean": {
+     "bbox": [
+      370,
+      60,
+      488,
+      261
+     ],
+     "area": 13772,
+     "fill": 0.573,
+     "w": 119,
+     "h": 202,
+     "centroid": [
+      434.3,
+      146.7
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 16,
+    "score": 0.9956552982330322,
+    "raw": {
+     "bbox": [
+      365,
+      60,
+      480,
+      263
+     ],
+     "area": 13593,
+     "score": 0.996,
+     "fill": 0.574,
+     "w": 116,
+     "h": 204
+    },
+    "clean": {
+     "bbox": [
+      365,
+      60,
+      480,
+      263
+     ],
+     "area": 13593,
+     "fill": 0.574,
+     "w": 116,
+     "h": 204,
+     "centroid": [
+      435.5,
+      145.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 17,
+    "score": 0.9969346523284912,
+    "raw": {
+     "bbox": [
+      366,
+      60,
+      477,
+      277
+     ],
+     "area": 12443,
+     "score": 0.997,
+     "fill": 0.51,
+     "w": 112,
+     "h": 218
+    },
+    "clean": {
+     "bbox": [
+      396,
+      60,
+      477,
+      277
+     ],
+     "area": 11582,
+     "fill": 0.648,
+     "w": 82,
+     "h": 218,
+     "centroid": [
+      441.7,
+      148.3
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 18,
+    "score": 0.9971858859062195,
+    "raw": {
+     "bbox": [
+      379,
+      60,
+      480,
+      285
+     ],
+     "area": 12363,
+     "score": 0.997,
+     "fill": 0.536,
+     "w": 102,
+     "h": 226
+    },
+    "clean": {
+     "bbox": [
+      379,
+      60,
+      480,
+      285
+     ],
+     "area": 12363,
+     "fill": 0.536,
+     "w": 102,
+     "h": 226,
+     "centroid": [
+      440.5,
+      144.1
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 19,
+    "score": 0.9969794750213623,
+    "raw": {
+     "bbox": [
+      396,
+      60,
+      483,
+      287
+     ],
+     "area": 13134,
+     "score": 0.997,
+     "fill": 0.655,
+     "w": 88,
+     "h": 228
+    },
+    "clean": {
+     "bbox": [
+      396,
+      60,
+      483,
+      287
+     ],
+     "area": 13134,
+     "fill": 0.655,
+     "w": 88,
+     "h": 228,
+     "centroid": [
+      446.7,
+      151.1
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 20,
+    "score": 0.9973715543746948,
+    "raw": {
+     "bbox": [
+      402,
+      60,
+      495,
+      285
+     ],
+     "area": 14817,
+     "score": 0.997,
+     "fill": 0.697,
+     "w": 94,
+     "h": 226
+    },
+    "clean": {
+     "bbox": [
+      402,
+      60,
+      495,
+      285
+     ],
+     "area": 14817,
+     "fill": 0.697,
+     "w": 94,
+     "h": 226,
+     "centroid": [
+      449.8,
+      156.1
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 21,
+    "score": 0.9973493814468384,
+    "raw": {
+     "bbox": [
+      389,
+      60,
+      514,
+      282
+     ],
+     "area": 17158,
+     "score": 0.997,
+     "fill": 0.611,
+     "w": 126,
+     "h": 223
+    },
+    "clean": {
+     "bbox": [
+      389,
+      60,
+      514,
+      282
+     ],
+     "area": 17158,
+     "fill": 0.611,
+     "w": 126,
+     "h": 223,
+     "centroid": [
+      450.3,
+      161.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 22,
+    "score": 0.9980478286743164,
+    "raw": {
+     "bbox": [
+      379,
+      60,
+      531,
+      283
+     ],
+     "area": 18211,
+     "score": 0.998,
+     "fill": 0.531,
+     "w": 153,
+     "h": 224
+    },
+    "clean": {
+     "bbox": [
+      379,
+      60,
+      531,
+      283
+     ],
+     "area": 18211,
+     "fill": 0.531,
+     "w": 153,
+     "h": 224,
+     "centroid": [
+      445.6,
+      164.2
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 23,
+    "score": 0.9982767105102539,
+    "raw": {
+     "bbox": [
+      339,
+      60,
+      537,
+      276
+     ],
+     "area": 18411,
+     "score": 0.998,
+     "fill": 0.426,
+     "w": 199,
+     "h": 217
+    },
+    "clean": {
+     "bbox": [
+      339,
+      60,
+      537,
+      276
+     ],
+     "area": 18411,
+     "fill": 0.426,
+     "w": 199,
+     "h": 217,
+     "centroid": [
+      442.3,
+      161.2
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 24,
+    "score": 0.9982919096946716,
+    "raw": {
+     "bbox": [
+      323,
+      60,
+      533,
+      279
+     ],
+     "area": 18821,
+     "score": 0.998,
+     "fill": 0.405,
+     "w": 211,
+     "h": 220
+    },
+    "clean": {
+     "bbox": [
+      323,
+      60,
+      533,
+      279
+     ],
+     "area": 18821,
+     "fill": 0.405,
+     "w": 211,
+     "h": 220,
+     "centroid": [
+      435.0,
+      157.3
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 25,
+    "score": 0.9980424642562866,
+    "raw": {
+     "bbox": [
+      330,
+      60,
+      509,
+      290
+     ],
+     "area": 19052,
+     "score": 0.998,
+     "fill": 0.458,
+     "w": 180,
+     "h": 231
+    },
+    "clean": {
+     "bbox": [
+      330,
+      60,
+      509,
+      290
+     ],
+     "area": 18425,
+     "fill": 0.443,
+     "w": 180,
+     "h": 231,
+     "centroid": [
+      429.3,
+      160.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 26,
+    "score": 0.9984331727027893,
+    "raw": {
+     "bbox": [
+      320,
+      60,
+      495,
+      289
+     ],
+     "area": 18972,
+     "score": 0.998,
+     "fill": 0.469,
+     "w": 176,
+     "h": 230
+    },
+    "clean": {
+     "bbox": [
+      340,
+      60,
+      495,
+      289
+     ],
+     "area": 18058,
+     "fill": 0.503,
+     "w": 156,
+     "h": 230,
+     "centroid": [
+      428.0,
+      160.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 27,
+    "score": 0.9985620379447937,
+    "raw": {
+     "bbox": [
+      294,
+      60,
+      504,
+      287
+     ],
+     "area": 18302,
+     "score": 0.999,
+     "fill": 0.38,
+     "w": 211,
+     "h": 228
+    },
+    "clean": {
+     "bbox": [
+      357,
+      60,
+      504,
+      287
+     ],
+     "area": 16890,
+     "fill": 0.501,
+     "w": 148,
+     "h": 228,
+     "centroid": [
+      429.3,
+      156.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 28,
+    "score": 0.998205304145813,
+    "raw": {
+     "bbox": [
+      296,
+      60,
+      512,
+      285
+     ],
+     "area": 17660,
+     "score": 0.998,
+     "fill": 0.36,
+     "w": 217,
+     "h": 226
+    },
+    "clean": {
+     "bbox": [
+      355,
+      60,
+      512,
+      285
+     ],
+     "area": 16002,
+     "fill": 0.448,
+     "w": 158,
+     "h": 226,
+     "centroid": [
+      436.7,
+      154.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 29,
+    "score": 0.9986372590065002,
+    "raw": {
+     "bbox": [
+      318,
+      60,
+      520,
+      293
+     ],
+     "area": 16810,
+     "score": 0.999,
+     "fill": 0.354,
+     "w": 203,
+     "h": 234
+    },
+    "clean": {
+     "bbox": [
+      353,
+      60,
+      520,
+      293
+     ],
+     "area": 15571,
+     "fill": 0.396,
+     "w": 168,
+     "h": 234,
+     "centroid": [
+      446.8,
+      157.3
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 30,
+    "score": 0.9981505274772644,
+    "raw": {
+     "bbox": [
+      332,
+      60,
+      527,
+      304
+     ],
+     "area": 16464,
+     "score": 0.998,
+     "fill": 0.343,
+     "w": 196,
+     "h": 245
+    },
+    "clean": {
+     "bbox": [
+      380,
+      60,
+      527,
+      304
+     ],
+     "area": 15182,
+     "fill": 0.419,
+     "w": 148,
+     "h": 245,
+     "centroid": [
+      458.7,
+      158.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 31,
+    "score": 0.9980509281158447,
+    "raw": {
+     "bbox": [
+      353,
+      60,
+      538,
+      335
+     ],
+     "area": 18474,
+     "score": 0.998,
+     "fill": 0.36,
+     "w": 186,
+     "h": 276
+    },
+    "clean": {
+     "bbox": [
+      432,
+      60,
+      538,
+      335
+     ],
+     "area": 17051,
+     "fill": 0.577,
+     "w": 107,
+     "h": 276,
+     "centroid": [
+      476.4,
+      173.3
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 32,
+    "score": 0.998207688331604,
+    "raw": {
+     "bbox": [
+      378,
+      60,
+      545,
+      349
+     ],
+     "area": 20284,
+     "score": 0.998,
+     "fill": 0.416,
+     "w": 168,
+     "h": 290
+    },
+    "clean": {
+     "bbox": [
+      448,
+      60,
+      545,
+      349
+     ],
+     "area": 18953,
+     "fill": 0.667,
+     "w": 98,
+     "h": 290,
+     "centroid": [
+      497.6,
+      177.3
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 33,
+    "score": 0.9979683756828308,
+    "raw": {
+     "bbox": [
+      396,
+      60,
+      565,
+      350
+     ],
+     "area": 22012,
+     "score": 0.998,
+     "fill": 0.445,
+     "w": 170,
+     "h": 291
+    },
+    "clean": {
+     "bbox": [
+      452,
+      60,
+      565,
+      350
+     ],
+     "area": 20778,
+     "fill": 0.626,
+     "w": 114,
+     "h": 291,
+     "centroid": [
+      507.6,
+      180.7
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 34,
+    "score": 0.9973069429397583,
+    "raw": {
+     "bbox": [
+      422,
+      60,
+      586,
+      349
+     ],
+     "area": 24982,
+     "score": 0.997,
+     "fill": 0.522,
+     "w": 165,
+     "h": 290
+    },
+    "clean": {
+     "bbox": [
+      422,
+      60,
+      586,
+      349
+     ],
+     "area": 24982,
+     "fill": 0.522,
+     "w": 165,
+     "h": 290,
+     "centroid": [
+      514.0,
+      178.2
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 35,
+    "score": 0.9976029992103577,
+    "raw": {
+     "bbox": [
+      440,
+      60,
+      600,
+      349
+     ],
+     "area": 26911,
+     "score": 0.998,
+     "fill": 0.576,
+     "w": 161,
+     "h": 290
+    },
+    "clean": {
+     "bbox": [
+      440,
+      60,
+      600,
+      349
+     ],
+     "area": 26911,
+     "fill": 0.576,
+     "w": 161,
+     "h": 290,
+     "centroid": [
+      518.4,
+      186.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 36,
+    "score": 0.9977080821990967,
+    "raw": {
+     "bbox": [
+      447,
+      60,
+      610,
+      349
+     ],
+     "area": 27807,
+     "score": 0.998,
+     "fill": 0.585,
+     "w": 164,
+     "h": 290
+    },
+    "clean": {
+     "bbox": [
+      447,
+      60,
+      610,
+      349
+     ],
+     "area": 27807,
+     "fill": 0.585,
+     "w": 164,
+     "h": 290,
+     "centroid": [
+      517.7,
+      194.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 37,
+    "score": 0.9982821941375732,
+    "raw": {
+     "bbox": [
+      434,
+      60,
+      623,
+      349
+     ],
+     "area": 26871,
+     "score": 0.998,
+     "fill": 0.488,
+     "w": 190,
+     "h": 290
+    },
+    "clean": {
+     "bbox": [
+      434,
+      60,
+      623,
+      349
+     ],
+     "area": 26871,
+     "fill": 0.488,
+     "w": 190,
+     "h": 290,
+     "centroid": [
+      513.4,
+      196.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 38,
+    "score": 0.9985968470573425,
+    "raw": {
+     "bbox": [
+      414,
+      60,
+      632,
+      350
+     ],
+     "area": 27297,
+     "score": 0.999,
+     "fill": 0.428,
+     "w": 219,
+     "h": 291
+    },
+    "clean": {
+     "bbox": [
+      414,
+      60,
+      632,
+      350
+     ],
+     "area": 27297,
+     "fill": 0.428,
+     "w": 219,
+     "h": 291,
+     "centroid": [
+      506.5,
+      196.2
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 39,
+    "score": 0.9989437460899353,
+    "raw": {
+     "bbox": [
+      396,
+      60,
+      632,
+      351
+     ],
+     "area": 26944,
+     "score": 0.999,
+     "fill": 0.389,
+     "w": 237,
+     "h": 292
+    },
+    "clean": {
+     "bbox": [
+      396,
+      60,
+      632,
+      351
+     ],
+     "area": 26944,
+     "fill": 0.389,
+     "w": 237,
+     "h": 292,
+     "centroid": [
+      494.5,
+      193.9
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 40,
+    "score": 0.9990633130073547,
+    "raw": {
+     "bbox": [
+      386,
+      60,
+      626,
+      351
+     ],
+     "area": 26552,
+     "score": 0.999,
+     "fill": 0.377,
+     "w": 241,
+     "h": 292
+    },
+    "clean": {
+     "bbox": [
+      386,
+      60,
+      626,
+      351
+     ],
+     "area": 26552,
+     "fill": 0.377,
+     "w": 241,
+     "h": 292,
+     "centroid": [
+      484.6,
+      195.2
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 41,
+    "score": 0.999110996723175,
+    "raw": {
+     "bbox": [
+      390,
+      60,
+      609,
+      349
+     ],
+     "area": 26305,
+     "score": 0.999,
+     "fill": 0.412,
+     "w": 220,
+     "h": 290
+    },
+    "clean": {
+     "bbox": [
+      390,
+      60,
+      609,
+      349
+     ],
+     "area": 26305,
+     "fill": 0.412,
+     "w": 220,
+     "h": 290,
+     "centroid": [
+      470.2,
+      199.1
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 42,
+    "score": 0.9990494847297668,
+    "raw": {
+     "bbox": [
+      384,
+      60,
+      578,
+      334
+     ],
+     "area": 24829,
+     "score": 0.999,
+     "fill": 0.463,
+     "w": 195,
+     "h": 275
+    },
+    "clean": {
+     "bbox": [
+      384,
+      60,
+      578,
+      334
+     ],
+     "area": 24829,
+     "fill": 0.463,
+     "w": 195,
+     "h": 275,
+     "centroid": [
+      455.8,
+      200.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 43,
+    "score": 0.9990215301513672,
+    "raw": {
+     "bbox": [
+      363,
+      60,
+      548,
+      334
+     ],
+     "area": 22497,
+     "score": 0.999,
+     "fill": 0.44,
+     "w": 186,
+     "h": 275
+    },
+    "clean": {
+     "bbox": [
+      363,
+      60,
+      548,
+      334
+     ],
+     "area": 22497,
+     "fill": 0.44,
+     "w": 186,
+     "h": 275,
+     "centroid": [
+      442.3,
+      195.3
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 44,
+    "score": 0.9988204836845398,
+    "raw": {
+     "bbox": [
+      329,
+      60,
+      492,
+      334
+     ],
+     "area": 21638,
+     "score": 0.999,
+     "fill": 0.48,
+     "w": 164,
+     "h": 275
+    },
+    "clean": {
+     "bbox": [
+      329,
+      60,
+      492,
+      334
+     ],
+     "area": 21638,
+     "fill": 0.48,
+     "w": 164,
+     "h": 275,
+     "centroid": [
+      419.7,
+      183.0
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 45,
+    "score": 0.9990599751472473,
+    "raw": {
+     "bbox": [
+      299,
+      60,
+      498,
+      331
+     ],
+     "area": 24880,
+     "score": 0.999,
+     "fill": 0.457,
+     "w": 200,
+     "h": 272
+    },
+    "clean": {
+     "bbox": [
+      335,
+      60,
+      498,
+      331
+     ],
+     "area": 24226,
+     "fill": 0.543,
+     "w": 164,
+     "h": 272,
+     "centroid": [
+      409.6,
+      187.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 46,
+    "score": 0.9992251396179199,
+    "raw": {
+     "bbox": [
+      288,
+      60,
+      503,
+      329
+     ],
+     "area": 24244,
+     "score": 0.999,
+     "fill": 0.416,
+     "w": 216,
+     "h": 270
+    },
+    "clean": {
+     "bbox": [
+      320,
+      60,
+      503,
+      329
+     ],
+     "area": 23844,
+     "fill": 0.48,
+     "w": 184,
+     "h": 270,
+     "centroid": [
+      401.4,
+      184.0
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 47,
+    "score": 0.9991346001625061,
+    "raw": {
+     "bbox": [
+      281,
+      60,
+      503,
+      328
+     ],
+     "area": 22709,
+     "score": 0.999,
+     "fill": 0.379,
+     "w": 223,
+     "h": 269
+    },
+    "clean": {
+     "bbox": [
+      304,
+      60,
+      503,
+      328
+     ],
+     "area": 22499,
+     "fill": 0.418,
+     "w": 200,
+     "h": 269,
+     "centroid": [
+      388.4,
+      179.4
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 48,
+    "score": 0.9988905787467957,
+    "raw": {
+     "bbox": [
+      292,
+      60,
+      503,
+      312
+     ],
+     "area": 20074,
+     "score": 0.999,
+     "fill": 0.374,
+     "w": 212,
+     "h": 253
+    },
+    "clean": {
+     "bbox": [
+      306,
+      60,
+      503,
+      312
+     ],
+     "area": 20066,
+     "fill": 0.401,
+     "w": 198,
+     "h": 253,
+     "centroid": [
+      381.6,
+      171.2
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 49,
+    "score": 0.9990856647491455,
+    "raw": {
+     "bbox": [
+      312,
+      60,
+      494,
+      289
+     ],
+     "area": 16027,
+     "score": 0.999,
+     "fill": 0.381,
+     "w": 183,
+     "h": 230
+    },
+    "clean": {
+     "bbox": [
+      312,
+      60,
+      494,
+      289
+     ],
+     "area": 16027,
+     "fill": 0.381,
+     "w": 183,
+     "h": 230,
+     "centroid": [
+      386.7,
+      161.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 50,
+    "score": 0.9994696974754333,
+    "raw": {
+     "bbox": [
+      290,
+      60,
+      482,
+      289
+     ],
+     "area": 12229,
+     "score": 0.999,
+     "fill": 0.275,
+     "w": 193,
+     "h": 230
+    },
+    "clean": {
+     "bbox": [
+      334,
+      60,
+      482,
+      289
+     ],
+     "area": 12204,
+     "fill": 0.356,
+     "w": 149,
+     "h": 230,
+     "centroid": [
+      394.1,
+      170.5
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 51,
+    "score": 0.9993388056755066,
+    "raw": {
+     "bbox": [
+      349,
+      60,
+      448,
+      289
+     ],
+     "area": 6753,
+     "score": 0.999,
+     "fill": 0.294,
+     "w": 100,
+     "h": 230
+    },
+    "clean": {
+     "bbox": [
+      349,
+      60,
+      448,
+      272
+     ],
+     "area": 6297,
+     "fill": 0.296,
+     "w": 100,
+     "h": 213,
+     "centroid": [
+      396.3,
+      176.1
+     ]
+    },
+    "state": "suspect",
+    "flags": [
+     "area_drop"
+    ]
+   },
+   {
+    "frame": 52,
+    "score": 0.9979797005653381,
+    "raw": {
+     "bbox": [
+      374,
+      61,
+      412,
+      289
+     ],
+     "area": 1761,
+     "score": 0.998,
+     "fill": 0.197,
+     "w": 39,
+     "h": 229
+    },
+    "clean": {
+     "bbox": [
+      383,
+      194,
+      412,
+      289
+     ],
+     "area": 1707,
+     "fill": 0.593,
+     "w": 30,
+     "h": 96,
+     "centroid": [
+      394.7,
+      238.0
+     ]
+    },
+    "state": "suspect",
+    "flags": [
+     "area_drop"
+    ]
+   },
+   {
+    "frame": 53,
+    "score": 0.9954517483711243,
+    "raw": {
+     "bbox": [
+      290,
+      140,
+      416,
+      288
+     ],
+     "area": 1100,
+     "score": 0.995,
+     "fill": 0.058,
+     "w": 127,
+     "h": 149
+    },
+    "clean": {
+     "bbox": [
+      398,
+      254,
+      416,
+      288
+     ],
+     "area": 434,
+     "fill": 0.653,
+     "w": 19,
+     "h": 35,
+     "centroid": [
+      405.4,
+      273.7
+     ]
+    },
+    "state": "suspect",
+    "flags": [
+     "area_drop",
+     "raw_multi_component"
+    ]
+   },
+   {
+    "frame": 54,
+    "score": 0.9894764423370361,
+    "raw": {
+     "bbox": [
+      203,
+      60,
+      430,
+      274
+     ],
+     "area": 8509,
+     "score": 0.989,
+     "fill": 0.174,
+     "w": 228,
+     "h": 215
+    },
+    "clean": {
+     "bbox": [
+      423,
+      262,
+      430,
+      274
+     ],
+     "area": 82,
+     "fill": 0.788,
+     "w": 8,
+     "h": 13,
+     "centroid": [
+      426.1,
+      267.9
+     ]
+    },
+    "state": "suspect",
+    "flags": [
+     "area_drop",
+     "raw_multi_component"
+    ]
+   },
+   {
+    "frame": 55,
+    "score": 0.9962772727012634,
+    "raw": {
+     "bbox": [
+      199,
+      60,
+      357,
+      232
+     ],
+     "area": 11271,
+     "score": 0.996,
+     "fill": 0.41,
+     "w": 159,
+     "h": 173
+    },
+    "clean": {
+     "bbox": [
+      257,
+      60,
+      357,
+      232
+     ],
+     "area": 11177,
+     "fill": 0.64,
+     "w": 101,
+     "h": 173,
+     "centroid": [
+      304.1,
+      141.0
+     ]
+    },
+    "state": "suspect",
+    "flags": [
+     "area_jump",
+     "pos_jump"
+    ]
+   },
+   {
+    "frame": 56,
+    "score": 0.9963372945785522,
+    "raw": {
+     "bbox": [
+      247,
+      60,
+      371,
+      235
+     ],
+     "area": 11659,
+     "score": 0.996,
+     "fill": 0.53,
+     "w": 125,
+     "h": 176
+    },
+    "clean": {
+     "bbox": [
+      247,
+      60,
+      371,
+      235
+     ],
+     "area": 11659,
+     "fill": 0.53,
+     "w": 125,
+     "h": 176,
+     "centroid": [
+      301.9,
+      145.2
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 57,
+    "score": 0.9979926347732544,
+    "raw": {
+     "bbox": [
+      247,
+      60,
+      390,
+      253
+     ],
+     "area": 12865,
+     "score": 0.998,
+     "fill": 0.461,
+     "w": 144,
+     "h": 194
+    },
+    "clean": {
+     "bbox": [
+      247,
+      60,
+      390,
+      253
+     ],
+     "area": 12865,
+     "fill": 0.461,
+     "w": 144,
+     "h": 194,
+     "centroid": [
+      297.3,
+      155.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 58,
+    "score": 0.9981091022491455,
+    "raw": {
+     "bbox": [
+      197,
+      60,
+      391,
+      259
+     ],
+     "area": 13662,
+     "score": 0.998,
+     "fill": 0.35,
+     "w": 195,
+     "h": 200
+    },
+    "clean": {
+     "bbox": [
+      197,
+      60,
+      391,
+      259
+     ],
+     "area": 13662,
+     "fill": 0.35,
+     "w": 195,
+     "h": 200,
+     "centroid": [
+      288.2,
+      161.6
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 59,
+    "score": 0.9984754920005798,
+    "raw": {
+     "bbox": [
+      200,
+      60,
+      357,
+      259
+     ],
+     "area": 13345,
+     "score": 0.998,
+     "fill": 0.422,
+     "w": 158,
+     "h": 200
+    },
+    "clean": {
+     "bbox": [
+      200,
+      60,
+      357,
+      259
+     ],
+     "area": 13159,
+     "fill": 0.416,
+     "w": 158,
+     "h": 200,
+     "centroid": [
+      270.6,
+      154.9
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 60,
+    "score": 0.9986193180084229,
+    "raw": {
+     "bbox": [
+      202,
+      60,
+      333,
+      258
+     ],
+     "area": 13678,
+     "score": 0.999,
+     "fill": 0.521,
+     "w": 132,
+     "h": 199
+    },
+    "clean": {
+     "bbox": [
+      202,
+      60,
+      333,
+      258
+     ],
+     "area": 13183,
+     "fill": 0.502,
+     "w": 132,
+     "h": 199,
+     "centroid": [
+      260.3,
+      154.5
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   },
+   {
+    "frame": 61,
+    "score": 0.9987918734550476,
+    "raw": {
+     "bbox": [
+      191,
+      60,
+      315,
+      256
+     ],
+     "area": 13689,
+     "score": 0.999,
+     "fill": 0.556,
+     "w": 125,
+     "h": 197
+    },
+    "clean": {
+     "bbox": [
+      191,
+      60,
+      315,
+      256
+     ],
+     "area": 13689,
+     "fill": 0.556,
+     "w": 125,
+     "h": 197,
+     "centroid": [
+      242.5,
+      153.8
+     ]
+    },
+    "state": "valid",
+    "flags": []
+   }
+  ],
+  "created_at": "2026-12-06 22:58:44"
+ },
+ "events": [
+  {
+   "start_s": 0.0,
+   "end_s": 0.9,
+   "observed_action": "球员右脚在球后方，身体前倾，准备触球。",
+   "evidence_frames": [
+    0
+   ],
+   "target_visibility": "clear",
+   "ball_state": "at_feet",
+   "interpretation": "",
+   "uncertainty": "看不清",
+   "evidence_frame_ids": [
+    0
+   ],
+   "evidence_times": [
+    0.0
+   ],
+   "guard_flags": [],
+   "guard_verdict": "ok",
+   "guard_note": "看不清"
+  },
+  {
+   "start_s": 0.9,
+   "end_s": 1.7,
+   "observed_action": "球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。",
+   "evidence_frames": [
+    1,
+    2
+   ],
+   "target_visibility": "clear",
+   "ball_state": "at_feet",
+   "interpretation": "",
+   "uncertainty": "看不清",
+   "evidence_frame_ids": [
+    1,
+    2
+   ],
+   "evidence_times": [
+    0.9,
+    1.7
+   ],
+   "guard_flags": [],
+   "guard_verdict": "ok",
+   "guard_note": "看不清"
+  },
+  {
+   "start_s": 1.7,
+   "end_s": 2.6,
+   "observed_action": "球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。",
+   "evidence_frames": [
+    3
+   ],
+   "target_visibility": "clear",
+   "ball_state": "at_feet",
+   "interpretation": "",
+   "uncertainty": "看不清",
+   "evidence_frame_ids": [
+    3
+   ],
+   "evidence_times": [
+    2.6
+   ],
+   "guard_flags": [],
+   "guard_verdict": "ok",
+   "guard_note": "看不清"
+  },
+  {
+   "start_s": 2.6,
+   "end_s": 3.5,
+   "observed_action": "球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。",
+   "evidence_frames": [
+    4,
+    5
+   ],
+   "target_visibility": "partial",
+   "ball_state": "at_feet",
+   "interpretation": "",
+   "uncertainty": "看不清",
+   "evidence_frame_ids": [
+    4,
+    5
+   ],
+   "evidence_times": [
+    3.5,
+    4.4
+   ],
+   "guard_flags": [],
+   "guard_verdict": "ok",
+   "guard_note": "看不清"
+  },
+  {
+   "start_s": 3.5,
+   "end_s": 4.4,
+   "observed_action": "球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。",
+   "evidence_frames": [
+    6
+   ],
+   "target_visibility": "partial",
+   "ball_state": "at_feet",
+   "interpretation": "",
+   "uncertainty": "看不清",
+   "evidence_frame_ids": [
+    6
+   ],
+   "evidence_times": [
+    5.2
+   ],
+   "guard_flags": [],
+   "guard_verdict": "ok",
+   "guard_note": "看不清"
+  },
+  {
+   "start_s": 4.4,
+   "end_s": 5.2,
+   "observed_action": "球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。",
+   "evidence_frames": [
+    7
+   ],
+   "target_visibility": "partial",
+   "ball_state": "at_feet",
+   "interpretation": "",
+   "uncertainty": "看不清",
+   "evidence_frame_ids": [
+    7
+   ],
+   "evidence_times": [
+    6.1
+   ],
+   "guard_flags": [],
+   "guard_verdict": "ok",
+   "guard_note": "看不清"
+  }
+ ]
+}

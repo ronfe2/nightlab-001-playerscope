@@ -1,0 +1,15 @@
+# model weights (never commit)
+models/
+*.safetensors
+*.npz
+# runtime outputs
+runs/
+*.log
+__pycache__/
+.venv/
+.DS_Store
+# non-redistributable source footage (broadcast rights)
+samples/raw/
+samples/B_match/
+samples/C_occlusion/
+testdata/

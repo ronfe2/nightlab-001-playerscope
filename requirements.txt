@@ -1,0 +1,13 @@
+# Python 3.13 on macOS arm64 (Apple Silicon). Generated 2026-12-06 from a working venv.
+mlx==0.32.5
+mlx-vlm==0.8.3
+gradio==6.33.0
+av==19.0.2
+numpy==2.5.5
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+imageio-ffmpeg==0.8.2
+huggingface-hub==2.6.0
+transformers==5.26.0
+# mlx-cv is installed from git (see README): mlx-cv @ git+https://github.com/appautomaton/mlx-cv@f9efadb

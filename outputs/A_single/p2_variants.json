@@ -1,0 +1,381 @@
+{
+ "guard": {
+  "frames": 62,
+  "valid": 57,
+  "suspect": 5,
+  "lost": 0,
+  "raw_median_width": 158.5,
+  "clean_median_width": 125.5,
+  "raw_min_fill": 0.058,
+  "clean_min_fill": 0.296
+ },
+ "variants": [
+  {
+   "variant": "T1_8",
+   "n_frames": 8,
+   "style": "t1",
+   "prompt_tokens": 2840,
+   "generation_tokens": 571,
+   "latency_s": 14.1,
+   "events": [
+    {
+     "start_s": 0.0,
+     "end_s": 0.9,
+     "observed_action": "球员右脚在球后方，身体前倾，准备触球。",
+     "evidence_frames": [
+      0
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "看不清",
+     "evidence_frame_ids": [
+      0
+     ],
+     "evidence_times": [
+      0.0
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": "看不清"
+    },
+    {
+     "start_s": 0.9,
+     "end_s": 1.7,
+     "observed_action": "球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。",
+     "evidence_frames": [
+      1,
+      2
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "看不清",
+     "evidence_frame_ids": [
+      1,
+      2
+     ],
+     "evidence_times": [
+      0.9,
+      1.7
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": "看不清"
+    },
+    {
+     "start_s": 1.7,
+     "end_s": 2.6,
+     "observed_action": "球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。",
+     "evidence_frames": [
+      3
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "看不清",
+     "evidence_frame_ids": [
+      3
+     ],
+     "evidence_times": [
+      2.6
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": "看不清"
+    },
+    {
+     "start_s": 2.6,
+     "end_s": 3.5,
+     "observed_action": "球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。",
+     "evidence_frames": [
+      4,
+      5
+     ],
+     "target_visibility": "partial",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "看不清",
+     "evidence_frame_ids": [
+      4,
+      5
+     ],
+     "evidence_times": [
+      3.5,
+      4.4
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": "看不清"
+    },
+    {
+     "start_s": 3.5,
+     "end_s": 4.4,
+     "observed_action": "球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。",
+     "evidence_frames": [
+      6
+     ],
+     "target_visibility": "partial",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "看不清",
+     "evidence_frame_ids": [
+      6
+     ],
+     "evidence_times": [
+      5.2
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": "看不清"
+    },
+    {
+     "start_s": 4.4,
+     "end_s": 5.2,
+     "observed_action": "球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。",
+     "evidence_frames": [
+      7
+     ],
+     "target_visibility": "partial",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "看不清",
+     "evidence_frame_ids": [
+      7
+     ],
+     "evidence_times": [
+      6.1
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": "看不清"
+    }
+   ],
+   "summary": {
+    "events": 6,
+    "ok": 6,
+    "uncertain": 0,
+    "reject": 0
+   },
+   "raw_text": "[\n    {\n        \"start_s\": 0.0,\n        \"end_s\": 0.9,\n        \"observed_action\": \"球员右脚在球后方，身体前倾，准备触球。\",\n        \"evidence_frames\": [0],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 0.9,\n        \"end_s\": 1.7,\n        \"observed_action\": \"球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。\",\n        \"evidence_frames\": [1, 2],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 1.7,\n        \"end_s\": 2.6,\n        \"observed_action\": \"球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。\",\n        \"evidence_frames\": [3],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 2.6,\n        \"end_s\": 3.5,\n        \"observed_action\": \"球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。\",\n        \"evidence_frames\": [4, 5],\n        \"target_visibility\": \"partial\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 3.5,\n        \"end_s\": 4.4,\n        \"observed_action\": \"球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。\",\n        \"evidence_frames\": [6],\n        \"target_visibility\": \"partial\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 4.4,\n        \"end_s\": 5.2,\n        \"observed_action\": \"球员左脚向前迈步，右脚向后移动，身体重心前移，",
+   "sample_times": [
+    0.0,
+    0.9,
+    1.7,
+    2.6,
+    3.5,
+    4.4,
+    5.2,
+    6.1
+   ]
+  },
+  {
+   "variant": "T1_16",
+   "n_frames": 16,
+   "style": "t1",
+   "prompt_tokens": 5298,
+   "generation_tokens": 700,
+   "latency_s": 21.5,
+   "events": [],
+   "summary": {
+    "events": 0,
+    "ok": 0,
+    "uncertain": 0,
+    "reject": 0
+   },
+   "raw_text": "[\n    {\n        \"start_s\": 0.0,\n        \"end_s\": 0.4,\n        \"observed_action\": \"球员右脚在球后方，身体前倾，准备触球。\",\n        \"evidence_frames\": [0],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 0.4,\n        \"end_s\": 0.8,\n        \"observed_action\": \"球员左脚向后撤步，右脚靠近球。\",\n        \"evidence_frames\": [1],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 0.8,\n        \"end_s\": 1.2,\n        \"observed_action\": \"球员右脚向后蹬地，身体重心后移，准备踢球。\",\n        \"evidence_frames\": [2],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 1.2,\n        \"end_s\": 1.6,\n        \"observed_action\": \"球员右脚向前迈出，左脚在后，身体前倾，准备踢球。\",\n        \"evidence_frames\": [3],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 1.6,\n        \"end_s\": 2.0,\n        \"observed_action\": \"球员右脚向前踢球，左脚在后，身体前倾。\",\n        \"evidence_frames\": [4],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"看不清\"\n    },\n    {\n        \"start_s\": 2.0,\n        \"end_s\": 2.4,\n        \"observed_action\": \"球员右脚向前踢球，左脚在后，身体前倾。\",\n        \"evidence_frames\": [5],\n      ",
+   "sample_times": [
+    0.0,
+    0.4,
+    0.8,
+    1.2,
+    1.6,
+    2.0,
+    2.4,
+    2.8,
+    3.3,
+    3.7,
+    4.1,
+    4.5,
+    4.9,
+    5.3,
+    5.7,
+    6.1
+   ]
+  },
+  {
+   "variant": "T2_8",
+   "n_frames": 8,
+   "style": "t2",
+   "prompt_tokens": 5432,
+   "generation_tokens": 635,
+   "latency_s": 21.0,
+   "events": [
+    {
+     "start_s": 0.0,
+     "end_s": 0.9,
+     "observed_action": "球员右脚在球后方，身体前倾，准备触球。",
+     "evidence_frames": [
+      0
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "",
+     "evidence_frame_ids": [
+      0
+     ],
+     "evidence_times": [
+      0.0
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": ""
+    },
+    {
+     "start_s": 0.9,
+     "end_s": 1.7,
+     "observed_action": "球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。",
+     "evidence_frames": [
+      1
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "",
+     "evidence_frame_ids": [
+      1
+     ],
+     "evidence_times": [
+      0.9
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": ""
+    },
+    {
+     "start_s": 1.7,
+     "end_s": 2.6,
+     "observed_action": "球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。",
+     "evidence_frames": [
+      2
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "",
+     "evidence_frame_ids": [
+      2
+     ],
+     "evidence_times": [
+      1.7
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": ""
+    },
+    {
+     "start_s": 2.6,
+     "end_s": 3.5,
+     "observed_action": "球员左脚向前跨步，右脚向后撤，身体前倾，准备踢球。",
+     "evidence_frames": [
+      3
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "",
+     "evidence_frame_ids": [
+      3
+     ],
+     "evidence_times": [
+      2.6
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": ""
+    },
+    {
+     "start_s": 3.5,
+     "end_s": 4.4,
+     "observed_action": "球员右脚向前踢球，左脚在后，身体前倾，完成踢球动作。",
+     "evidence_frames": [
+      4
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "",
+     "evidence_frame_ids": [
+      4
+     ],
+     "evidence_times": [
+      3.5
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": ""
+    },
+    {
+     "start_s": 4.4,
+     "end_s": 5.2,
+     "observed_action": "球员左脚向前迈步，右脚在后，身体前倾，准备踢球。",
+     "evidence_frames": [
+      5
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "",
+     "evidence_frame_ids": [
+      5
+     ],
+     "evidence_times": [
+      4.4
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": ""
+    },
+    {
+     "start_s": 5.2,
+     "end_s": 6.1,
+     "observed_action": "球员右脚向前踢球，左脚在后，身体前倾，完成踢球动作。",
+     "evidence_frames": [
+      6
+     ],
+     "target_visibility": "clear",
+     "ball_state": "at_feet",
+     "interpretation": "",
+     "uncertainty": "",
+     "evidence_frame_ids": [
+      6
+     ],
+     "evidence_times": [
+      5.2
+     ],
+     "guard_flags": [],
+     "guard_verdict": "ok",
+     "guard_note": ""
+    }
+   ],
+   "summary": {
+    "events": 7,
+    "ok": 7,
+    "uncertain": 0,
+    "reject": 0
+   },
+   "raw_text": "[\n    {\n        \"start_s\": 0.0,\n        \"end_s\": 0.9,\n        \"observed_action\": \"球员右脚在球后方，身体前倾，准备触球。\",\n        \"evidence_frames\": [0],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"\"\n    },\n    {\n        \"start_s\": 0.9,\n        \"end_s\": 1.7,\n        \"observed_action\": \"球员左脚向前迈步，右脚向后移动，身体重心前移，准备踢球。\",\n        \"evidence_frames\": [1],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"\"\n    },\n    {\n        \"start_s\": 1.7,\n        \"end_s\": 2.6,\n        \"observed_action\": \"球员右脚向后撤，左脚向前跨步，身体前倾，准备踢球。\",\n        \"evidence_frames\": [2],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"\"\n    },\n    {\n        \"start_s\": 2.6,\n        \"end_s\": 3.5,\n        \"observed_action\": \"球员左脚向前跨步，右脚向后撤，身体前倾，准备踢球。\",\n        \"evidence_frames\": [3],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"\"\n    },\n    {\n        \"start_s\": 3.5,\n        \"end_s\": 4.4,\n        \"observed_action\": \"球员右脚向前踢球，左脚在后，身体前倾，完成踢球动作。\",\n        \"evidence_frames\": [4],\n        \"target_visibility\": \"clear\",\n        \"ball_state\": \"at_feet\",\n        \"interpretation\": \"\",\n        \"uncertainty\": \"\"\n    },\n    {\n        \"start_s\": 4.4,\n        \"end_s\": 5.2,\n        \"observed_action\": \"球员左脚向前迈步，右脚在后，身体前倾，准备踢球。\",\n        \"evidence_frame",
+   "sample_times": [
+    0.0,
+    0.9,
+    1.7,
+    2.6,
+    3.5,
+    4.4,
+    5.2,
+    6.1
+   ]
+  }
+ ]
+}
